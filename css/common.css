@@ -56,7 +56,20 @@ img {
 
 .header-logo {
   display: block;
-  width: 170px;
+  width: 280px;
+  height: auto;
+  position: relative;
+  top: 10px;
+}
+
+.header-logo::after,
+.header-logo:hover::after {
+  display: none;
+}
+.header-logo,
+.header-logo:hover {
+  border-bottom: none;
+  text-decoration: none;
 }
 
 .site-menu ul {
@@ -138,7 +151,16 @@ img {
   }
 
   .header-logo {
-    width: 100px;
+    width: 120px;
+    position: relative;
+    top: 16px;
+  }
+
+  .header-logo,
+  .header-logo img {
+    border: none;
+    outline: none;
+    box-shadow: none;
   }
 
   .header-site-menu {
@@ -151,6 +173,10 @@ img {
     padding-top: 30px;
     padding-bottom: 50px;
     display: none;
+  }
+
+  .header-site-menu .site-menu a {
+    margin-inline: auto;
   }
 
   .header-site-menu.is-show {
@@ -195,7 +221,19 @@ img {
   }
 
   .footer-logo {
+    display: block;
+    width: fit-content;
     margin-top: 60px;
+    margin: 0 auto 24px;
+    border: none;
+    position: relative;
+    top: -35px;
+  }
+
+  .footer-logo img {
+    display: block;
+    width: 180px;
+    margin: 0 auto 50px;
   }
 
   .footer-tel {
