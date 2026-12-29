@@ -4,7 +4,7 @@
 
 .first-view {
   height: calc(100vh - 160px);
-  background-image: url(/images/images1.jpg);
+  background-image: url(../images/images1.jpg);
   background-repeat: no-repeat;
   background-position: center center;
   background-size: cover;
